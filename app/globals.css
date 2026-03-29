@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+html { scroll-behavior: smooth; }
+body { @apply bg-[#f7f3ec] text-phico-charcoal antialiased; }
+.section-shell { @apply mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24; }
+.glass { @apply border border-white/20 bg-white/10 backdrop-blur-xl; }

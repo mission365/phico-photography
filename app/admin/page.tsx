@@ -1,0 +1,2 @@
+const stats = [{ label: 'Bookings', value: '128' }, { label: 'Packages', value: '12' }, { label: 'Photos', value: '248' }, { label: 'Films', value: '14' }];
+export default function AdminOverviewPage() { return <div><h1 className="text-3xl font-semibold">Dashboard Overview</h1><div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-4">{stats.map((stat) => <div key={stat.label} className="rounded-[28px] bg-white p-6 shadow-soft"><p className="text-sm text-black/60">{stat.label}</p><p className="mt-4 text-4xl font-semibold">{stat.value}</p></div>)}</div></div>; }

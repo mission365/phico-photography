@@ -1,0 +1,3 @@
+import Link from 'next/link';
+const items = [['Overview', '/admin'], ['Bookings', '/admin/bookings'], ['Packages', '/admin/packages'], ['Photos', '/admin/photos'], ['Films', '/admin/films'], ['Pricing', '/admin/pricing'], ['Content', '/admin/content']];
+export function AdminSidebar() { return <aside className="min-h-screen border-r border-black/10 bg-white p-6"><div className="mb-8 text-lg font-semibold tracking-[0.18em]">PHICO CMS</div><nav className="space-y-2 text-sm">{items.map(([label, href]) => <Link key={href} href={href} className="block rounded-2xl px-4 py-3 hover:bg-black/[0.04]">{label}</Link>)}</nav></aside>; }
